@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor PDF</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Conversor de PDF a Texto o Audio</h1>
+        <form method="post" enctype="multipart/form-data" class="form-box">
+            <label class="file-input">
+                <input type="file" name="pdf" accept=".pdf" required>
+                <span class="file-name">Seleccionar archivo</span>
+            </label>
+
+            <div class="actions">
+                <button type="submit" name="texto" class="btn-texto">📄 Descargar como Texto</button>
+                <button type="submit" name="audio" class="btn-audio">🔊 Descargar como Audio</button>
+            </div>
+        </form>
+
+        {% if texto %}
+        <h2>Texto extraído:</h2>
+        <textarea rows="15" cols="80">{{ texto }}</textarea>
+        {% endif %}
+    </main>
+
+    <footer>
+        © 2025 Frank Flores. Todos los derechos reservados.
+    </footer>
+
+    <script>
+const fileInput = document.querySelector('.file-input input');
+const fileName = document.querySelector('.file-name');
+
+fileInput.addEventListener('change', () => {
+    if (fileInput.files.length > 0) {
+        fileName.textContent = fileInput.files[0].name;
+    } else {
+        fileName.textContent = "Seleccionar archivo";
+    }
+ });
+ </script>
+
+</body>
+</html>

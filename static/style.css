@@ -1,0 +1,134 @@
+/* -------------------------------
+   Reset
+---------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* -------------------------------
+   Body
+---------------------------------*/
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: linear-gradient(135deg, #1f2b70, #793f99);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* -------------------------------
+   Contenedor principal
+---------------------------------*/
+.container {
+  background: rgba(20, 20, 60, 0.95); /* un poco más opaco */
+  padding: 50px;                     /* más espacio interno */
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 95%;                         /* ocupa más del ancho de la pantalla */
+  max-width: 600px;                   /* contenedor más ancho en escritorio */
+}
+
+
+
+/* -------------------------------
+   Títulos
+---------------------------------*/
+h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* -------------------------------
+   Input archivo
+---------------------------------*/
+.file-input {
+  display: inline-block;
+  background: #1e1e40;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #ccc;
+  margin-bottom: 20px;
+  transition: background 0.3s;
+}
+
+.file-input:hover {
+  background: #2f2f60;
+}
+
+.file-input input[type="file"] {
+  display: none;
+}
+
+/* -------------------------------
+   Botones
+---------------------------------*/
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  background: -o-linear-gradient(135deg,#00bcd4, #009688);
+  flex: 1;
+  padding: 12px 20px;  
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: transform 0.2s;
+  color: #fff;
+}
+
+.btn-texto {
+  background: #1db6c7;
+}
+
+.btn-audio {
+  background: #1780a1;
+}
+
+button:hover {
+  
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* -------------------------------
+   Textarea
+---------------------------------*/
+textarea {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  resize: vertical;
+  font-family: monospace;
+}
+
+/* -------------------------------
+   Footer
+---------------------------------*/
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 90px;
+  font-size: 0.85em;
+  color: #aaa;
+}
+
+
